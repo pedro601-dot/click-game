@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Click Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- START SCREEN -->
+  <div id="start-screen">                             <!-- div is a generic container -->
+
+    <h1>Click Game</h1>
+
+    <p>Click the red box as many times as possible before time runs out.</p>
+
+    <button id="start-btn">
+      Start Game                                      <!-- This is the text inside the button -->
+    </button>                                         <!-- We can have all this in the same line of code or on separate lines -->
+
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="game-screen" class="hidden">               <!-- Class="hidden" hides the element -->
+
+    <h1>Click the Box!</h1>
+
+    <p>
+      Score:
+      <span id="score">0</span>                       <!-- span is an inline container AND shows 0 -->
+    </p>
+
+    <p>
+      Time:
+      <span id="time">10</span>                       <!-- In the js file we will identify this element by its id -->
+    </p>
+
+    <div id="box"></div>
+
+  </div>
+
+  <!-- GAME OVER SCREEN -->
+  <div id="game-over" class="hidden">
+
+    <h1>Game Over</h1>
+
+    <p>
+      Your Score:
+      <span id="final-score"></span>
+    </p>
+
+    <p>
+      High Score:
+      <span id="high-score">0</span>
+    </p>
+
+    <button id="restart-btn">
+      Play Again
+    </button>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
